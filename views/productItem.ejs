@@ -1,0 +1,53 @@
+<div class="card h-100 shadow-sm">
+
+  <div class="card-body">
+
+    <h4>
+
+      <%= product.name %>
+
+    </h4>
+
+    <p>
+
+      <%= product.description %>
+
+    </p>
+
+    <h5>
+
+      ₹ <%= product.price %>
+
+    </h5>
+
+    <p>
+
+      Category :
+
+      <%= product.category.name %>
+
+    </p>
+
+    <p>
+
+      Owner :
+
+      <%= product.owner.username %>
+
+    </p>
+
+    <a href="/products/edit/<%= product._id %>" class="btn btn-warning">
+
+      Edit
+
+    </a>
+
+    <a href="/products/delete/<%= product._id %>" class="btn btn-danger">
+
+      Delete
+
+    </a>
+
+  </div>
+
+</div>

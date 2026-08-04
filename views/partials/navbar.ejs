@@ -1,0 +1,85 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+
+
+        <!-- Mobile Button -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <% if(user){ %>
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="/products">
+                         Home
+                    </a>
+                </li>
+
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="/products">
+                         Products
+                    </a>
+                </li>
+
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="/products/my">
+                         My Products
+                    </a>
+                </li>
+
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="/products/add">
+                         Add Product
+                    </a>
+                </li>
+
+                <li class="nav-item mx-2">
+                    <a class="nav-link" href="/categories">
+                         Categories
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="d-flex align-items-center">
+
+                <span class="badge bg-light text-dark fs-6 me-3 px-3 py-2">
+                    👤 <%= user.username %>
+                </span>
+
+                <a href="/logout" class="btn btn-danger">
+                    Logout
+                </a>
+
+            </div>
+
+            <% } else { %>
+
+            <div class="ms-auto">
+
+                <a href="/login" class="btn btn-outline-light me-2">
+                    Login
+                </a>
+
+                <a href="/register" class="btn btn-warning">
+                    Register
+                </a>
+
+            </div>
+
+            <% } %>
+
+        </div>
+
+    </div>
+</nav>
